@@ -1,0 +1,186 @@
+.settings-page {
+  min-height: 100vh;
+  background: #eef2f7;
+  padding: 35px;
+  color: #0f172a;
+  font-family: 'Inter', Arial, sans-serif;
+}
+
+/* Page Header */
+
+.settings-page > a {
+  display: inline-block;
+  color: #059669;
+  text-decoration: none;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.settings-page > h1 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.settings-page > p {
+  color: #64748b;
+  margin-bottom: 28px;
+}
+
+/* Settings Cards */
+
+.settings-card {
+  background: white;
+  padding: 28px;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+}
+
+.settings-card h2 {
+  font-size: 21px;
+  margin-bottom: 20px;
+}
+
+.settings-card p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+
+/* Edit Profile */
+
+.settings-card a {
+  display: inline-block;
+  padding: 11px 22px;
+  margin-top: 12px;
+  border-radius: 8px;
+  color: #047857;
+  background: #d1fae5;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.settings-card a:hover {
+  background: #a7f3d0;
+}
+
+/* Password Form */
+
+.settings-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.settings-card label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.settings-card input {
+  width: 100%;
+  max-width: 500px;
+  padding: 13px 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  background: white;
+  font-size: 15px;
+  outline: none;
+  margin-bottom: 8px;
+}
+
+.settings-card input:focus {
+  border-color: #059669;
+  box-shadow: 0 0 0 3px #d1fae5;
+}
+
+/* Update Password Button */
+
+.settings-card button {
+  width: 220px;
+  padding: 13px;
+  border: none;
+  border-radius: 9px;
+  background: #059669;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.settings-card button:hover {
+  background: #047857;
+}
+
+.settings-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Response Message */
+
+.settings-card .settings-message {
+  background: #f1f5f9;
+  color: #334155;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+/* Logout Button */
+
+.settings-card .logout-button {
+  background: #fee2e2;
+  color: #dc2626;
+  margin-top: 10px;
+}
+
+.settings-card .logout-button:hover {
+  background: #fecaca;
+}
+
+/* Desktop Layout */
+
+@media (min-width: 1024px) {
+  .settings-page {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-content: start;
+    align-items: start;
+  }
+
+  .settings-page > a,
+  .settings-page > h1,
+  .settings-page > p {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+  }
+
+  .settings-card {
+    margin-bottom: 0;
+  }
+}
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+  .settings-page {
+    padding: 18px;
+  }
+
+  .settings-page > h1 {
+    font-size: 25px;
+  }
+
+  .settings-card {
+    padding: 20px;
+  }
+
+  .settings-card button {
+    width: 100%;
+  }
+}

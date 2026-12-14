@@ -1,0 +1,16 @@
+.register-message {
+  font-size: 14px;
+  color: #475569;
+  background: #e2e8f0;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+.register-link {
+  text-decoration: none;
+}
+
+.register-link:hover {
+  text-decoration: underline;
+}

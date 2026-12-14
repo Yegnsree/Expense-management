@@ -1,0 +1,227 @@
+.expense-page {
+  min-height: 100vh;
+  background: #f1f5f9;
+  padding: 35px;
+  color: #0f172a;
+}
+
+.expense-page > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #047857;
+  text-decoration: none;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.expense-page > h1 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.expense-page > p {
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+/* Form and History Cards */
+
+.expense-form-card,
+.expense-history {
+  background: white;
+  padding: 28px;
+  border-radius: 15px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px #00000005;
+  margin-bottom: 25px;
+}
+
+.expense-form-card h2,
+.expense-history h2 {
+  font-size: 20px;
+  margin-bottom: 22px;
+}
+
+/* Form Inputs */
+
+.expense-form-card label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #334155;
+}
+
+.expense-form-card input,
+.expense-form-card select {
+  width: 100%;
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 16px;
+  font-family: inherit;
+  background: white;
+  outline: none;
+}
+
+.expense-form-card input:focus,
+.expense-form-card select:focus {
+  border-color: #059669;
+  box-shadow: 0 0 0 3px #05966920;
+}
+
+/* Add and Update Button */
+
+.expense-form-card button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #059669;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.expense-form-card button:hover {
+  background: #047857;
+}
+
+/* Cancel Edit Button */
+
+.expense-form-card .cancel-edit {
+  background: #e2e8f0;
+  color: #475569;
+  margin-top: 10px;
+}
+
+.expense-form-card .cancel-edit:hover {
+  background: #cbd5e1;
+}
+
+/* Expense History Table */
+
+.expense-table-wrapper {
+  overflow-x: auto;
+}
+
+.expense-history table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.expense-history th {
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.expense-history th,
+.expense-history td {
+  padding: 16px;
+  border-bottom: 1px solid #e2e8f0;
+  white-space: nowrap;
+}
+
+.expense-history td {
+  font-size: 14px;
+}
+
+/* Edit and Delete Buttons */
+
+.expense-history td button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.expense-history td .edit-btn {
+  background: #d1fae5;
+  color: #047857;
+  margin-right: 8px;
+}
+
+.expense-history td .edit-btn:hover {
+  background: #a7f3d0;
+}
+
+.expense-history td .delete-btn {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.expense-history td .delete-btn:hover {
+  background: #fecaca;
+}
+
+/* Empty State */
+
+.expense-history > p {
+  text-align: center;
+  padding: 30px;
+  color: #94a3b8;
+}
+
+/* Total Expenses */
+
+.expense-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  background: #0f172a;
+  color: white;
+  padding: 22px;
+  border-radius: 10px;
+  margin-top: 25px;
+}
+
+.expense-total h2 {
+  color: #34d399;
+  font-size: 26px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+  .expense-page {
+    padding: 16px;
+  }
+
+  .expense-page > h1 {
+    font-size: 24px;
+  }
+
+  .expense-form-card,
+  .expense-history {
+    padding: 18px;
+  }
+
+  .expense-history th,
+  .expense-history td {
+    padding: 12px;
+  }
+
+  .expense-total h2 {
+    font-size: 22px;
+  }
+}

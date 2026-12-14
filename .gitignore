@@ -1,0 +1,28 @@
+# Frontend
+node_modules/
+dist/
+
+# Backend
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Database
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Security
+.env
+.env.*
+.expense_management_secret
+*.pem
+
+# Deployment
+deploy/
+expense-management.zip
+
+# Logs
+*.log

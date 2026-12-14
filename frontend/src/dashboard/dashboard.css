@@ -1,0 +1,500 @@
+.dash-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+/* Sidebar */
+
+.dash-sidebar {
+  width: 260px;
+  flex-shrink: 0;
+  background: #0f172a;
+  color: white;
+  padding: 25px 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.dash-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #34d399;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.dash-profile {
+  text-align: center;
+  padding: 30px 0;
+  border-bottom: 1px solid #334155;
+  overflow-wrap: anywhere;
+}
+
+.dash-avatar {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background: #059669;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.dash-profile p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  color: #94a3b8;
+  font-size: 13px;
+  margin: 8px 0 15px;
+}
+
+.dash-edit {
+  display: inline-block;
+  color: #34d399;
+  font-size: 13px;
+  text-decoration: none;
+  border: 1px solid #059669;
+  padding: 8px 20px;
+  border-radius: 6px;
+}
+
+.dash-edit:hover {
+  background: #134e4a;
+}
+
+/* Navigation */
+
+.dash-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 25px;
+}
+
+.dash-nav button,
+.dash-logout {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #cbd5e1;
+  font-size: 14px;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.dash-nav button.active {
+  background: #059669;
+  color: white;
+}
+
+.dash-nav button:not(:disabled):hover {
+  background: #047857;
+}
+
+.dash-nav button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.dash-logout {
+  margin-top: auto;
+  color: #fca5a5;
+}
+
+.dash-logout:hover {
+  background: #ffffff10;
+}
+
+/* Main Content */
+
+.dash-main {
+  flex: 1;
+  min-width: 0;
+  padding: 30px;
+}
+
+.dash-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.dash-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dash-header h1 {
+  font-size: 26px;
+}
+
+.dash-header p,
+.dash-welcome p {
+  color: #64748b;
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+.dash-date {
+  background: white;
+  padding: 10px 15px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.dash-welcome {
+  margin: 25px 0;
+}
+
+/* Income and Balance Cards */
+
+.dash-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.dash-card {
+  padding: 28px;
+  border-radius: 16px;
+  color: white;
+  box-shadow: 0 5px 15px #00000010;
+}
+
+.income-card {
+  background: linear-gradient(135deg, #0f172a, #334155);
+}
+
+.balance-card {
+  background: linear-gradient(135deg, #047857, #059669);
+}
+
+.dash-card h3 {
+  font-size: 15px;
+  font-weight: 500;
+  margin-top: 20px;
+}
+
+.dash-card h2 {
+  font-size: 30px;
+  margin: 12px 0 20px;
+  overflow-wrap: anywhere;
+}
+
+.dash-view {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffffff20;
+  border: 1px solid #ffffff40;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.dash-view:hover {
+  background: #ffffff35;
+}
+
+/* Add Expense Button */
+
+.dash-add {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #059669;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 16px;
+  width: 100%;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 24px 0;
+  cursor: pointer;
+}
+
+.dash-add:hover {
+  background: #047857;
+}
+
+/* Expense Warning */
+
+.dash-warning {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 22px;
+  font-size: 14px;
+}
+
+/* Savings and Spending Overview */
+
+.dash-overview {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.dash-panel {
+  min-width: 0;
+  background: white;
+  padding: 24px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+}
+
+.dash-panel h3 {
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.dash-panel p,
+.dash-panel span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* Savings Progress */
+
+.dash-progress {
+  height: 12px;
+  border-radius: 20px;
+  background: #e2e8f0;
+  margin: 30px 0 12px;
+  overflow: hidden;
+}
+
+.dash-progress-fill {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg, #047857, #34d399);
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.dash-savings-btn {
+  display: block;
+  margin-top: 20px;
+  padding: 10px 16px;
+  background: #d1fae5;
+  color: #047857;
+  border: none;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.dash-savings-btn:hover {
+  background: #a7f3d0;
+}
+
+/* Empty State */
+
+.dash-empty {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  padding: 30px 10px;
+  color: #94a3b8;
+  text-align: center;
+}
+
+.dash-empty h4 {
+  color: #475569;
+}
+
+.dash-empty h2 {
+  color: #0f172a;
+  overflow-wrap: anywhere;
+}
+
+/* Recent Transactions */
+
+.dash-transactions {
+  margin-top: 22px;
+}
+
+.dash-transaction-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.dash-transaction-header button {
+  background: transparent;
+  color: #059669;
+  border: none;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 10px;
+}
+
+.dash-transaction {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.dash-transaction:last-child {
+  border-bottom: none;
+}
+
+.dash-transaction-icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #d1fae5;
+  color: #047857;
+  border-radius: 10px;
+}
+
+.dash-transaction-details {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.dash-transaction-details h4 {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.dash-transaction-amount {
+  color: #dc2626;
+  font-size: 15px;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+/* Mobile Menu */
+
+.dash-menu,
+.dash-overlay {
+  display: none;
+}
+
+/* Mobile Responsiveness */
+
+@media (max-width: 768px) {
+
+  .dash-sidebar {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    max-width: 85vw;
+    z-index: 20;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+    overflow-y: auto;
+  }
+
+  .dash-sidebar.open {
+    transform: translateX(0);
+  }
+
+  .dash-overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: #00000060;
+    z-index: 15;
+  }
+
+  .dash-menu {
+    display: flex;
+    padding: 10px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 7px;
+    cursor: pointer;
+  }
+
+  .dash-main {
+    padding: 18px;
+  }
+
+  .dash-header {
+    flex-wrap: wrap;
+  }
+
+  .dash-cards,
+  .dash-overview {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .dash-header h1 {
+    font-size: 23px;
+  }
+
+  .dash-card {
+    padding: 22px;
+  }
+
+  .dash-card h2 {
+    font-size: 27px;
+  }
+
+  .dash-panel {
+    padding: 20px;
+  }
+}
+
+/* Small Mobile Screens */
+
+@media (max-width: 480px) {
+
+  .dash-transaction {
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .dash-transaction-amount {
+    font-size: 13px;
+  }
+
+  .dash-transaction-icon {
+    width: 35px;
+    height: 35px;
+  }
+
+  .dash-transaction-details p {
+    font-size: 11px;
+  }
+}
